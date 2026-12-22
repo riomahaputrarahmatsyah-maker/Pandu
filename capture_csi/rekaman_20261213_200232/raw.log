@@ -1,0 +1,680 @@
+2026-12-13T20:02:33.212 �
+2026-12-13T20:02:33.217 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:33.223 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:33.229 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:33.232 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:33.232 HDR,EVT,ms,type,info
+2026-12-13T20:02:33.256 E BOD: Brownout detector was triggered
+2026-12-13T20:02:33.267 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:33.268 Build:Mar 27 2021
+2026-12-13T20:02:33.273 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:33.273 Saved PC:0x40376cd1
+2026-12-13T20:02:33.278 SPIWP:0xee
+2026-12-13T20:02:33.279 mode:DIO, clock div:1
+2026-12-13T20:02:33.279 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:33.284 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:33.284 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:33.285 entry 0x403c889c
+2026-12-13T20:02:33.817 �
+2026-12-13T20:02:33.823 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:33.828 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:33.834 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:33.837 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:33.837 HDR,EVT,ms,type,info
+2026-12-13T20:02:33.861 E BOD: Brownout detector was triggered
+2026-12-13T20:02:33.872 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:33.873 Build:Mar 27 2021
+2026-12-13T20:02:33.878 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:33.878 Saved PC:0x40376cd1
+2026-12-13T20:02:33.883 SPIWP:0xee
+2026-12-13T20:02:33.884 mode:DIO, clock div:1
+2026-12-13T20:02:33.884 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:33.889 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:33.889 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:33.889 entry 0x403c889c
+2026-12-13T20:02:34.422 �
+2026-12-13T20:02:34.428 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:34.433 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:34.439 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:34.443 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:34.443 HDR,EVT,ms,type,info
+2026-12-13T20:02:34.466 E BOD: Brownout detector was triggered
+2026-12-13T20:02:34.478 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:34.478 Build:Mar 27 2021
+2026-12-13T20:02:34.483 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:34.483 Saved PC:0x40376cd1
+2026-12-13T20:02:34.489 SPIWP:0xee
+2026-12-13T20:02:34.489 mode:DIO, clock div:1
+2026-12-13T20:02:34.489 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:34.494 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:34.494 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:34.494 entry 0x403c889c
+2026-12-13T20:02:35.028 �
+2026-12-13T20:02:35.033 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:35.039 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:35.044 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:35.048 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:35.048 HDR,EVT,ms,type,info
+2026-12-13T20:02:35.071 E BOD: Brownout detector was triggered
+2026-12-13T20:02:35.083 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:35.083 Build:Mar 27 2021
+2026-12-13T20:02:35.089 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:35.089 Saved PC:0x40376cd1
+2026-12-13T20:02:35.094 SPIWP:0xee
+2026-12-13T20:02:35.094 mode:DIO, clock div:1
+2026-12-13T20:02:35.094 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:35.099 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:35.100 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:35.100 entry 0x403c889c
+2026-12-13T20:02:35.633 �
+2026-12-13T20:02:35.638 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:35.644 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:35.650 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:35.653 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:35.653 HDR,EVT,ms,type,info
+2026-12-13T20:02:35.676 E BOD: Brownout detector was triggered
+2026-12-13T20:02:35.688 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:35.688 Build:Mar 27 2021
+2026-12-13T20:02:35.693 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:35.694 Saved PC:0x40376cd1
+2026-12-13T20:02:35.699 SPIWP:0xee
+2026-12-13T20:02:35.699 mode:DIO, clock div:1
+2026-12-13T20:02:35.699 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:35.705 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:35.705 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:35.705 entry 0x403c889c
+2026-12-13T20:02:36.238 �
+2026-12-13T20:02:36.243 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:36.249 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:36.254 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:36.258 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:36.258 HDR,EVT,ms,type,info
+2026-12-13T20:02:36.283 E BOD: Brownout detector was triggered
+2026-12-13T20:02:36.295 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:36.295 Build:Mar 27 2021
+2026-12-13T20:02:36.300 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:36.300 Saved PC:0x40376cd1
+2026-12-13T20:02:36.306 SPIWP:0xee
+2026-12-13T20:02:36.306 mode:DIO, clock div:1
+2026-12-13T20:02:36.306 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:36.311 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:36.312 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:36.312 entry 0x403c889c
+2026-12-13T20:02:36.844 �
+2026-12-13T20:02:36.850 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:36.856 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:36.861 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:36.865 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:36.865 HDR,EVT,ms,type,info
+2026-12-13T20:02:36.894 E BOD: Brownout detector was triggered
+2026-12-13T20:02:36.905 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:36.905 Build:Mar 27 2021
+2026-12-13T20:02:36.911 rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:36.911 Saved PC:0x40376cd1
+2026-12-13T20:02:36.916 SPIWP:0xee
+2026-12-13T20:02:36.917 mode:DIO, clock div:1
+2026-12-13T20:02:36.917 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:36.922 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:36.922 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:36.922 entry 0x403c889c
+2026-12-13T20:02:37.455 �
+2026-12-13T20:02:37.461 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:37.466 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:37.472 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:37.476 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:37.476 HDR,EVT,ms,type,info
+2026-12-13T20:02:37.556 [NET] try 1/5 "GANTI_NAMA_WIFI"
+2026-12-13T20:02:37.559 [CMD] baris S hidup
+2026-12-13T20:02:37.837 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:37.846 Build:Mar 27 2021
+2026-12-13T20:02:37.851 rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:37.851 SPIWP:0xee
+2026-12-13T20:02:37.851 mode:DIO, clock div:1
+2026-12-13T20:02:37.857 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:37.857 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:37.857 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:37.858 entry 0x403c889c
+2026-12-13T20:02:38.391 �
+2026-12-13T20:02:38.396 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:38.402 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:38.407 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:38.411 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:38.411 HDR,EVT,ms,type,info
+2026-12-13T20:02:38.436 E BOD: Brownout detector was triggered
+2026-12-13T20:02:38.448 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:38.448 Build:Mar 27 2021
+2026-12-13T20:02:38.453 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:38.454 Saved PC:0x40376cd1
+2026-12-13T20:02:38.459 SPIWP:0xee
+2026-12-13T20:02:38.459 mode:DIO, clock div:1
+2026-12-13T20:02:38.459 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:38.465 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:38.465 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:38.465 entry 0x403c889c
+2026-12-13T20:02:38.998 �
+2026-12-13T20:02:39.003 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:39.009 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:39.014 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:39.019 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:39.019 HDR,EVT,ms,type,info
+2026-12-13T20:02:39.044 E BOD: Brownout detector was triggered
+2026-12-13T20:02:39.055 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:39.055 Build:Mar 27 2021
+2026-12-13T20:02:39.061 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:39.061 Saved PC:0x40376cd1
+2026-12-13T20:02:39.066 SPIWP:0xee
+2026-12-13T20:02:39.066 mode:DIO, clock div:1
+2026-12-13T20:02:39.067 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:39.072 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:39.072 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:39.072 entry 0x403c889c
+2026-12-13T20:02:39.605 �
+2026-12-13T20:02:39.611 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:39.617 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:39.622 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:39.625 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:39.625 HDR,EVT,ms,type,info
+2026-12-13T20:02:39.651 E BOD: Brownout detector was triggered
+2026-12-13T20:02:39.662 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:39.663 Build:Mar 27 2021
+2026-12-13T20:02:39.668 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:39.668 Saved PC:0x40376cd1
+2026-12-13T20:02:39.674 SPIWP:0xee
+2026-12-13T20:02:39.674 mode:DIO, clock div:1
+2026-12-13T20:02:39.674 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:39.679 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:39.679 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:39.680 entry 0x403c889c
+2026-12-13T20:02:40.212 �
+2026-12-13T20:02:40.218 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:40.223 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:40.229 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:40.232 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:40.232 HDR,EVT,ms,type,info
+2026-12-13T20:02:40.259 E BOD: Brownout detector was triggered
+2026-12-13T20:02:40.271 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:40.271 Build:Mar 27 2021
+2026-12-13T20:02:40.276 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:40.276 Saved PC:0x40376cd1
+2026-12-13T20:02:40.282 SPIWP:0xee
+2026-12-13T20:02:40.282 mode:DIO, clock div:1
+2026-12-13T20:02:40.282 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:40.288 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:40.288 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:40.288 entry 0x403c889c
+2026-12-13T20:02:40.821 �
+2026-12-13T20:02:40.826 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:40.832 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:40.837 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:40.841 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:40.841 HDR,EVT,ms,type,info
+2026-12-13T20:02:40.866 E BOD: Brownout detector was triggered
+2026-12-13T20:02:40.878 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:40.878 Build:Mar 27 2021
+2026-12-13T20:02:40.884 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:40.884 Saved PC:0x40376cd1
+2026-12-13T20:02:40.889 SPIWP:0xee
+2026-12-13T20:02:40.890 mode:DIO, clock div:1
+2026-12-13T20:02:40.890 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:40.895 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:40.895 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:40.895 entry 0x403c889c
+2026-12-13T20:02:41.428 �
+2026-12-13T20:02:41.433 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:41.439 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:41.445 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:41.448 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:41.448 HDR,EVT,ms,type,info
+2026-12-13T20:02:41.475 E BOD: Brownout detector was triggered
+2026-12-13T20:02:41.486 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:41.486 Build:Mar 27 2021
+2026-12-13T20:02:41.492 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:41.492 Saved PC:0x40376cd1
+2026-12-13T20:02:41.497 SPIWP:0xee
+2026-12-13T20:02:41.497 mode:DIO, clock div:1
+2026-12-13T20:02:41.497 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:41.503 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:41.503 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:41.503 entry 0x403c889c
+2026-12-13T20:02:42.036 �
+2026-12-13T20:02:42.042 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:42.047 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:42.053 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:42.056 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:42.056 HDR,EVT,ms,type,info
+2026-12-13T20:02:42.079 E BOD: Brownout detector was triggered
+2026-12-13T20:02:42.091 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:42.091 Build:Mar 27 2021
+2026-12-13T20:02:42.096 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:42.096 Saved PC:0x40376cd1
+2026-12-13T20:02:42.102 SPIWP:0xee
+2026-12-13T20:02:42.102 mode:DIO, clock div:1
+2026-12-13T20:02:42.102 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:42.107 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:42.108 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:42.108 entry 0x403c889c
+2026-12-13T20:02:42.641 �
+2026-12-13T20:02:42.646 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:42.652 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:42.657 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:42.661 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:42.661 HDR,EVT,ms,type,info
+2026-12-13T20:02:42.685 E BOD: Brownout detector was triggered
+2026-12-13T20:02:42.696 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:42.697 Build:Mar 27 2021
+2026-12-13T20:02:42.702 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:42.702 Saved PC:0x40376cd1
+2026-12-13T20:02:42.708 SPIWP:0xee
+2026-12-13T20:02:42.708 mode:DIO, clock div:1
+2026-12-13T20:02:42.708 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:42.713 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:42.713 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:42.713 entry 0x403c889c
+2026-12-13T20:02:43.246 �
+2026-12-13T20:02:43.252 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:43.258 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:43.263 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:43.267 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:43.267 HDR,EVT,ms,type,info
+2026-12-13T20:02:43.290 E BOD: Brownout detector was triggered
+2026-12-13T20:02:43.301 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:43.301 Build:Mar 27 2021
+2026-12-13T20:02:43.307 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:43.307 Saved PC:0x40376cd1
+2026-12-13T20:02:43.312 SPIWP:0xee
+2026-12-13T20:02:43.312 mode:DIO, clock div:1
+2026-12-13T20:02:43.313 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:43.318 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:43.318 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:43.318 entry 0x403c889c
+2026-12-13T20:02:43.851 �
+2026-12-13T20:02:43.857 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:43.862 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:43.868 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:43.871 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:43.872 HDR,EVT,ms,type,info
+2026-12-13T20:02:43.894 E BOD: Brownout detector was triggered
+2026-12-13T20:02:43.906 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:43.906 Build:Mar 27 2021
+2026-12-13T20:02:43.911 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:43.911 Saved PC:0x40376cd1
+2026-12-13T20:02:43.917 SPIWP:0xee
+2026-12-13T20:02:43.917 mode:DIO, clock div:1
+2026-12-13T20:02:43.917 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:43.922 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:43.922 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:43.923 entry 0x403c889c
+2026-12-13T20:02:44.456 �
+2026-12-13T20:02:44.462 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:44.467 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:44.472 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:44.476 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:44.477 HDR,EVT,ms,type,info
+2026-12-13T20:02:44.499 E BOD: Brownout detector was triggered
+2026-12-13T20:02:44.511 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:44.511 Build:Mar 27 2021
+2026-12-13T20:02:44.516 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:44.516 Saved PC:0x40376cd1
+2026-12-13T20:02:44.522 SPIWP:0xee
+2026-12-13T20:02:44.522 mode:DIO, clock div:1
+2026-12-13T20:02:44.522 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:44.527 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:44.528 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:44.528 entry 0x403c889c
+2026-12-13T20:02:45.061 �
+2026-12-13T20:02:45.066 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.144 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.152 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.152 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.152 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.152 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.153 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.153 Build:Mar 27 2021
+2026-12-13T20:02:57.153 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.153 Saved PC:0x40376cd1
+2026-12-13T20:02:57.153 SPIWP:0xee
+2026-12-13T20:02:57.153 mode:DIO, clock div:1
+2026-12-13T20:02:57.153 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.153 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.153 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.153 entry 0x403c889c
+2026-12-13T20:02:57.154 �
+2026-12-13T20:02:57.154 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.154 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.166 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.166 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.166 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.166 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.166 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.166 Build:Mar 27 2021
+2026-12-13T20:02:57.166 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.166 Saved PC:0x40376cd1
+2026-12-13T20:02:57.167 SPIWP:0xee
+2026-12-13T20:02:57.167 mode:DIO, clock div:1
+2026-12-13T20:02:57.167 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.167 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.167 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.167 entry 0x403c889c
+2026-12-13T20:02:57.167 �
+2026-12-13T20:02:57.167 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.168 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.170 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.170 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.170 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.170 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.171 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.171 Build:Mar 27 2021
+2026-12-13T20:02:57.171 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.171 Saved PC:0x40376cd1
+2026-12-13T20:02:57.171 SPIWP:0xee
+2026-12-13T20:02:57.171 mode:DIO, clock div:1
+2026-12-13T20:02:57.171 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.172 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.172 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.172 entry 0x403c889c
+2026-12-13T20:02:57.172 �
+2026-12-13T20:02:57.172 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.173 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.175 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.175 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.176 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.176 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.176 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.176 Build:Mar 27 2021
+2026-12-13T20:02:57.176 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.176 Saved PC:0x40376cd1
+2026-12-13T20:02:57.176 SPIWP:0xee
+2026-12-13T20:02:57.176 mode:DIO, clock div:1
+2026-12-13T20:02:57.176 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.177 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.177 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.177 entry 0x403c889c
+2026-12-13T20:02:57.177 �
+2026-12-13T20:02:57.177 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.177 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.185 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.185 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.185 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.185 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.185 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.185 Build:Mar 27 2021
+2026-12-13T20:02:57.185 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.185 Saved PC:0x40376cd1
+2026-12-13T20:02:57.185 SPIWP:0xee
+2026-12-13T20:02:57.185 mode:DIO, clock div:1
+2026-12-13T20:02:57.186 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.186 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.186 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.186 entry 0x403c889c
+2026-12-13T20:02:57.186 �
+2026-12-13T20:02:57.186 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.186 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.193 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.193 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.193 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.193 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.193 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.193 Build:Mar 27 2021
+2026-12-13T20:02:57.193 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.193 Saved PC:0x40376cd1
+2026-12-13T20:02:57.193 SPIWP:0xee
+2026-12-13T20:02:57.193 mode:DIO, clock div:1
+2026-12-13T20:02:57.193 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.193 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.194 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.194 entry 0x403c889c
+2026-12-13T20:02:57.194 �
+2026-12-13T20:02:57.194 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.194 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.197 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.197 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.197 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.197 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.197 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.197 Build:Mar 27 2021
+2026-12-13T20:02:57.197 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.197 Saved PC:0x40376cd1
+2026-12-13T20:02:57.197 SPIWP:0xee
+2026-12-13T20:02:57.197 mode:DIO, clock div:1
+2026-12-13T20:02:57.197 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.197 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.198 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.198 entry 0x403c889c
+2026-12-13T20:02:57.198 �
+2026-12-13T20:02:57.198 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.200 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.202 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.204 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.204 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.204 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.204 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.205 Build:Mar 27 2021
+2026-12-13T20:02:57.205 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.205 Saved PC:0x40376cd1
+2026-12-13T20:02:57.205 SPIWP:0xee
+2026-12-13T20:02:57.205 mode:DIO, clock div:1
+2026-12-13T20:02:57.205 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.205 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.205 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.205 entry 0x403c889c
+2026-12-13T20:02:57.206 �
+2026-12-13T20:02:57.206 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.206 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.207 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.208 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.209 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.209 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.209 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.209 Build:Mar 27 2021
+2026-12-13T20:02:57.210 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.210 Saved PC:0x40376cd1
+2026-12-13T20:02:57.210 SPIWP:0xee
+2026-12-13T20:02:57.210 mode:DIO, clock div:1
+2026-12-13T20:02:57.210 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.210 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.210 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.210 entry 0x403c889c
+2026-12-13T20:02:57.210 �
+2026-12-13T20:02:57.210 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.213 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.216 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.216 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.217 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.218 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.218 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.218 Build:Mar 27 2021
+2026-12-13T20:02:57.218 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.218 Saved PC:0x40376cd1
+2026-12-13T20:02:57.218 SPIWP:0xee
+2026-12-13T20:02:57.218 mode:DIO, clock div:1
+2026-12-13T20:02:57.218 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.219 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.219 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.219 entry 0x403c889c
+2026-12-13T20:02:57.219 �
+2026-12-13T20:02:57.219 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.219 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.221 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.221 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.221 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.221 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.221 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.222 Build:Mar 27 2021
+2026-12-13T20:02:57.222 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.222 Saved PC:0x40376cd1
+2026-12-13T20:02:57.222 SPIWP:0xee
+2026-12-13T20:02:57.222 mode:DIO, clock div:1
+2026-12-13T20:02:57.223 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.223 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.223 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.223 entry 0x403c889c
+2026-12-13T20:02:57.223 �
+2026-12-13T20:02:57.223 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.224 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.225 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.225 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.225 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.225 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.225 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.225 Build:Mar 27 2021
+2026-12-13T20:02:57.225 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.225 Saved PC:0x40376cd1
+2026-12-13T20:02:57.225 SPIWP:0xee
+2026-12-13T20:02:57.225 mode:DIO, clock div:1
+2026-12-13T20:02:57.225 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.226 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.226 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.226 entry 0x403c889c
+2026-12-13T20:02:57.226 �
+2026-12-13T20:02:57.226 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.226 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.228 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.228 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.228 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.228 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.229 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.229 Build:Mar 27 2021
+2026-12-13T20:02:57.229 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.229 Saved PC:0x40376cd1
+2026-12-13T20:02:57.229 SPIWP:0xee
+2026-12-13T20:02:57.229 mode:DIO, clock div:1
+2026-12-13T20:02:57.229 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.229 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.229 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.229 entry 0x403c889c
+2026-12-13T20:02:57.229 �
+2026-12-13T20:02:57.229 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.233 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.234 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.234 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.234 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.234 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.234 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.235 Build:Mar 27 2021
+2026-12-13T20:02:57.235 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.235 Saved PC:0x40376cd1
+2026-12-13T20:02:57.235 SPIWP:0xee
+2026-12-13T20:02:57.235 mode:DIO, clock div:1
+2026-12-13T20:02:57.235 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.235 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.235 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.235 entry 0x403c889c
+2026-12-13T20:02:57.235 �
+2026-12-13T20:02:57.235 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.235 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.236 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.236 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.237 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.237 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.237 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.237 Build:Mar 27 2021
+2026-12-13T20:02:57.237 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.237 Saved PC:0x40376cd1
+2026-12-13T20:02:57.237 SPIWP:0xee
+2026-12-13T20:02:57.237 mode:DIO, clock div:1
+2026-12-13T20:02:57.237 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.237 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.237 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.237 entry 0x403c889c
+2026-12-13T20:02:57.237 �
+2026-12-13T20:02:57.237 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.237 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.238 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.238 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.238 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.238 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.239 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.239 Build:Mar 27 2021
+2026-12-13T20:02:57.239 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.239 Saved PC:0x40376cd1
+2026-12-13T20:02:57.239 SPIWP:0xee
+2026-12-13T20:02:57.239 mode:DIO, clock div:1
+2026-12-13T20:02:57.239 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.239 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.239 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.239 entry 0x403c889c
+2026-12-13T20:02:57.239 �
+2026-12-13T20:02:57.239 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.240 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.240 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.240 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.240 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.241 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.241 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.241 Build:Mar 27 2021
+2026-12-13T20:02:57.241 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.241 Saved PC:0x40376cd1
+2026-12-13T20:02:57.241 SPIWP:0xee
+2026-12-13T20:02:57.241 mode:DIO, clock div:1
+2026-12-13T20:02:57.241 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.241 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.241 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.241 entry 0x403c889c
+2026-12-13T20:02:57.241 �
+2026-12-13T20:02:57.241 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.241 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.242 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.242 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.242 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.243 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.243 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.243 Build:Mar 27 2021
+2026-12-13T20:02:57.243 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.243 Saved PC:0x40376cd1
+2026-12-13T20:02:57.243 SPIWP:0xee
+2026-12-13T20:02:57.243 mode:DIO, clock div:1
+2026-12-13T20:02:57.243 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.244 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.244 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.244 entry 0x403c889c
+2026-12-13T20:02:57.244 �
+2026-12-13T20:02:57.244 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.246 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.248 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.249 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.249 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.249 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.249 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.249 Build:Mar 27 2021
+2026-12-13T20:02:57.249 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.249 Saved PC:0x40376cd1
+2026-12-13T20:02:57.249 SPIWP:0xee
+2026-12-13T20:02:57.249 mode:DIO, clock div:1
+2026-12-13T20:02:57.249 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.249 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.249 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.249 entry 0x403c889c
+2026-12-13T20:02:57.249 �
+2026-12-13T20:02:57.249 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.250 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.251 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.252 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.252 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.252 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.252 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.252 Build:Mar 27 2021
+2026-12-13T20:02:57.252 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.253 Saved PC:0x40376cd1
+2026-12-13T20:02:57.253 SPIWP:0xee
+2026-12-13T20:02:57.253 mode:DIO, clock div:1
+2026-12-13T20:02:57.253 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.253 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.253 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.253 entry 0x403c889c
+2026-12-13T20:02:57.253 �
+2026-12-13T20:02:57.253 # === ESPectre: pencatat riset + zona jarak + pipeline jatuh dasar ===
+2026-12-13T20:02:57.253 # Ketik ? untuk bantuan. Setelah reset, jaga ruangan diam 10-30 detik (kalibrasi).
+2026-12-13T20:02:57.254 HDR,S,ms,prob,thr,rssi,motion,ready,label
+2026-12-13T20:02:57.254 HDR,W,ms,label,mean,max,sd,frac,rssi,rssi_sd,occ,stage,zone_m,zone_conf
+2026-12-13T20:02:57.254 HDR,EVT,ms,type,info
+2026-12-13T20:02:57.254 E BOD: Brownout detector was triggered
+2026-12-13T20:02:57.254 ESP-ROM:esp32s3-20210327
+2026-12-13T20:02:57.254 Build:Mar 27 2021
+2026-12-13T20:02:57.254 rst:0x3 (RTC_SW_SYS_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+2026-12-13T20:02:57.255 Saved PC:0x40376cd1
+2026-12-13T20:02:57.255 SPIWP:0xee
+2026-12-13T20:02:57.255 mode:DIO, clock div:1
+2026-12-13T20:02:57.255 load:0x3fce2820,len:0x1050
+2026-12-13T20:02:57.255 load:0x403c8700,len:0xcf0
+2026-12-13T20:02:57.255 load:0x403cb700,len:0x30e4
+2026-12-13T20:02:57.255 entry 0x403c889c

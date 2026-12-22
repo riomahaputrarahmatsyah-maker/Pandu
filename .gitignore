@@ -1,0 +1,7 @@
+# Kredensial lokal
+secrets.h
+*.secret.h
+
+# Sampah Python
+__pycache__/
+*.pyc
